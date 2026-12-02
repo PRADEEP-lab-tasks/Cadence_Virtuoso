@@ -11,4 +11,3 @@
 \a nrResizeWindow(cdsLibEditor list(95 123 500 400))
 \a nrSetCurrentWindow(cdsLibEditor)
 \a exit(0)
-
