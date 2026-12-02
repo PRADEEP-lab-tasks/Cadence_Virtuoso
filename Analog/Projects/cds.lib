@@ -8,3 +8,4 @@ DEFINE Mosfet_90nm /home/students/Desktop/PRACTICE_DESIGNS/Analog_projects/Mosfe
 DEFINE Mosfet_45nm /home/students/Desktop/PRACTICE_DESIGNS/Analog_projects/Mosfet_45nm
 DEFINE Digital_opamp /home/students/Desktop/PRACTICE_DESIGNS/Analog_projects/Digital_opamp
 DEFINE avTech /home/install/ASSURA41/tools.lnx86/assura/etc/avtech/avTech
+
