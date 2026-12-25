@@ -10,7 +10,6 @@ This repository contains analog CMOS circuit designs implemented using **Cadence
 - Layout XL
 - Assura / PVS
 - CMOS 180nm & 90nm PDKs
-- 
 
 ---
 
@@ -32,7 +31,10 @@ LVS Verification
     ↓
 Parasitic Extraction (PEX)
     ↓
-Post-Layout Simulation
+Back Annotation
+    ↓
+Post-Layout Simulation    
+
 ```
 
 ---
